@@ -1,0 +1,292 @@
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shri Shrinivas Pharma – Generic Medical Wholesale Dealer</title>
+  <meta name="description" content="Shri Shrinivas Pharma (SSP Since 1995) – Generic medical wholesale dealer in Ariyalur. Stockist for Cipla, Searle, Zydus Cadila, Wockhardt, Biochem, Glanto, Alkem generic, Zee Laboratories, common medicines, BD & HMD (Dispovan) syringes, surgical items, BP apparatus, stethoscopes, digital thermometers." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#0b7fab; /* teal-blue */
+      --accent:#28a745; /* green */
+      --ink:#0f172a; /* dark slate for text */
+      --pill:#12a0d1;
+      --caps:#6f42c1;
+    }
+    html,body{scroll-behavior:smooth}
+    body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; color:var(--ink)}
+
+    /* Subtle medical icon background using SVG data-uri */
+    .bg-med{
+      background-image:
+        radial-gradient(ellipse at top left, rgba(11,127,171,.08), rgba(11,127,171,0) 60%),
+        radial-gradient(ellipse at bottom right, rgba(40,167,69,.08), rgba(40,167,69,0) 60%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%2312a0d1' stroke-width='3' stroke-opacity='.18'%3E%3Crect x='10' y='10' width='40' height='20' rx='10'/%3E%3Cpath d='M85 20h-8v-8h-10v8h-8v10h8v8h10v-8h8z' stroke='%236f42c1'/%3E%3Ccircle cx='110' cy='110' r='12'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: auto, auto, 180px 180px;
+      background-position: center, center, 0 0;
+    }
+
+    .navbar{backdrop-filter:saturate(140%) blur(6px)}
+    .navbar .brand-title{font-weight:700; letter-spacing:.3px}
+    .logo-ssp{display:flex; align-items:center; gap:.6rem}
+    .logo-ssp .tag{
+      font-weight:800; letter-spacing:2px; font-size:1rem;
+      background:linear-gradient(90deg,var(--brand),#34c3eb);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+      text-transform:uppercase
+    }
+
+    .hero{padding: 64px 0 24px;}
+    .hero-card{background:rgba(255,255,255,.85); border:1px solid rgba(0,0,0,.06)}
+    .hero h1{font-weight:800}
+    .badge-soft{background:rgba(11,127,171,.12); color:var(--brand)}
+
+    .section{padding:64px 0}
+    .section-title{font-weight:800}
+    .category-card{transition:transform .2s ease, box-shadow .2s ease}
+    .category-card:hover{transform:translateY(-4px); box-shadow:0 1rem 2rem rgba(0,0,0,.08)}
+
+    .highlight{font-weight:700}
+    .whatsapp-fab{position:fixed; right:16px; bottom:16px; z-index:1050}
+
+    footer a{text-decoration:none}
+  </style>
+</head>
+<body class="bg-med">
+  <!-- Top mini bar -->
+  <div class="bg-dark text-light small py-1">
+    <div class="container d-flex justify-content-between">
+      <div class="fw-semibold">SSP <span class="text-warning">Since 1995</span></div>
+      <div>
+        <i class="bi bi-telephone me-1"></i><a class="link-light" href="tel:+919443162172">+91 94431 62172</a>
+        <span class="mx-2">|</span>
+        <a class="link-light" target="_blank" href="https://maps.app.goo.gl/jNsDyhjsod7g4AVL7"><i class="bi bi-geo-alt me-1"></i>Directions</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand logo-ssp" href="#">
+        <img src="balaji.png" alt="Lord Balaji" width="40" height="40" class="rounded-circle border" />
+        <span class="brand-title">Shri Shrinivas Pharma</span>
+        <span class="tag ms-2">SSP Since 1995</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stockist">Stockist</a></li>
+          <li class="nav-item"><a class="nav-link" href="#enquiry">Enquiry</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <div class="p-4 p-md-5 rounded-4 hero-card">
+            <span class="badge badge-soft rounded-pill">Generic Medical Wholesale Dealer</span>
+            <h1 class="display-5 mt-3">Your Trusted <span class="text-primary">Medical & Surgical</span> Distributor in <span class="text-success">Ariyalur</span></h1>
+            <p class="lead text-secondary mb-4">Supplying pharmacies, hospitals and clinics with genuine products, fair pricing and speedy delivery.</p>
+            <div class="d-flex gap-2">
+              <a href="#enquiry" class="btn btn-primary btn-lg"><i class="bi bi-bag-plus me-2"></i>Place Enquiry</a>
+              <a href="#stockist" class="btn btn-outline-primary btn-lg"><i class="bi bi-capsule me-2"></i>Our Brands</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <img class="img-fluid rounded-4 shadow" alt="Medical background" src="https://www.sciencepharma.com/wp-content/uploads/2024/09/forms_drugs_baner_rf-scaled.jpg" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About / Address -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <h2 class="section-title">About Us</h2>
+          <p>We are <span class="highlight">Shri Shrinivas Pharma</span>, a <span class="highlight">Generic Medical Wholesale Dealer</span> serving Ariyalur and nearby regions. We prioritize genuine supply, compliant storage, and on-time service.</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i>GST billing & batch traceability</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i>Temperature-aware logistics</li>
+            <li class="mb-2"><i class="bi bi-check2-circle text-success me-2"></i>Dedicated order support</li>
+          </ul>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+            <h5 class="mb-3">Address</h5>
+            <p class="mb-1">19, Ponnusamy Aranmanai Street,</p>
+            <p class="mb-1">Ariyalur – 621704.</p>
+            <p class="mb-3">Tamil Nadu, India</p>
+            <a class="btn btn-success w-100" target="_blank" href="https://maps.app.goo.gl/jNsDyhjsod7g4AVL7"><i class="bi bi-geo-alt me-2"></i>Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stockist Section -->
+  <section id="stockist" class="section bg-white">
+    <div class="container">
+      <h2 class="section-title mb-3">We are <span class="highlight text-primary">STOCKIST</span> for</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush shadow-sm rounded-4">
+            <li class="list-group-item"><strong>Cipla</strong></li>
+            <li class="list-group-item"><strong>Searle</strong></li>
+            <li class="list-group-item"><strong>Zydus Cadila</strong></li>
+            <li class="list-group-item"><strong>Wockhardt</strong></li>
+            <li class="list-group-item"><strong>Biochem</strong></li>
+            <li class="list-group-item"><strong>Glanto</strong></li>
+            <li class="list-group-item"><strong>Alkem (Generic)</strong></li>
+            <li class="list-group-item"><strong>Zee Laboratories</strong></li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush shadow-sm rounded-4">
+            <li class="list-group-item"><strong>Common medicines</strong></li>
+            <li class="list-group-item"><strong>BD Syringes</strong></li>
+            <li class="list-group-item"><strong>HMD (Dispovan Syringes)</strong></li>
+            <li class="list-group-item"><strong>Surgical Items</strong></li>
+            <li class="list-group-item"><strong>BP Apparatus</strong></li>
+            <li class="list-group-item"><strong>Stethoscopes</strong></li>
+            <li class="list-group-item"><strong>Digital Thermometers</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enquiry (WhatsApp) -->
+  <section id="enquiry" class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title">Place an Enquiry</h2>
+          <p class="text-secondary">Send your requirement list. We will confirm stock and best rates.</p>
+          <form id="enquiryForm" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Pharmacy / Hospital Name</label>
+                <input type="text" class="form-control" required />
+                <div class="invalid-feedback">Please enter your business name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Contact Person</label>
+                <input type="text" class="form-control" required />
+                <div class="invalid-feedback">Please enter a contact person.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone</label>
+                <input type="tel" class="form-control" pattern="[0-9]{10}" required />
+                <div class="invalid-feedback">Enter 10-digit mobile number.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email (optional)</label>
+                <input type="email" class="form-control" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Items / Requirements</label>
+                <textarea class="form-control" rows="5" placeholder="Example: Paracetamol 500mg – 20 boxes
+BD 5ml Syringes – 10 sleeves" required></textarea>
+                <div class="invalid-feedback">Please add your item list.</div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-success" type="submit"><i class="bi bi-whatsapp me-2"></i>Send WhatsApp</button>
+                <button class="btn btn-outline-primary" type="button" id="copyBtn"><i class="bi bi-clipboard me-2"></i>Copy as Text</button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+            <h5 class="mb-3">Quick Contacts</h5>
+            <p class="fs-5 mb-2"><strong>Contact:</strong> <a class="link-dark" href="tel:+919443162172">+91 94431 62172</a></p>
+            <p class="mb-0"><strong>Address:</strong> 19, Ponnusamy Aranmanai Street, Ariyalur – 621704.</p>
+            <hr>
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+              <iframe src="https://www.google.com/maps?q=19%2C%20Ponnusamy%20Aranmanai%20Street%2C%20Ariyalur%20621704&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <a class="btn btn-outline-success w-100 mt-2" target="_blank" href="https://maps.app.goo.gl/jNsDyhjsod7g4AVL7"><i class="bi bi-map me-2"></i>Open Full Map</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="py-4 bg-white border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small">© <span id="year"></span> Shri Shrinivas Pharma. <strong>SSP Since 1995</strong>.</div>
+      <div class="small"><strong>Contact:</strong> <a href="tel:+919443162172">+91 94431 62172</a> • <a target="_blank" href="https://maps.app.goo.gl/jNsDyhjsod7g4AVL7">Directions</a></div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a class="btn btn-success rounded-circle whatsapp-fab" href="https://wa.me/919443162172" target="_blank" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp fs-4"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Enquiry form -> WhatsApp compose
+    (function(){
+      const form = document.getElementById('enquiryForm');
+      const copyBtn = document.getElementById('copyBtn');
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        if(!form.checkValidity()){
+          e.stopPropagation(); form.classList.add('was-validated'); return;
+        }
+        const [biz, person, phone, email, items] = form.querySelectorAll('input, textarea');
+        const msg = `*New Order / Enquiry*%0A%0A*Business:* ${encodeURIComponent(biz.value)}%0A*Contact:* ${encodeURIComponent(person.value)}%0A*Phone:* ${encodeURIComponent(phone.value)}%0A*Email:* ${encodeURIComponent(email.value)}%0A%0A*Items:*%0A${encodeURIComponent(items.value)}`;
+        window.open(`https://wa.me/919443162172?text=${msg}`, '_blank');
+      });
+      copyBtn.addEventListener('click', ()=>{
+        const [biz, person, phone, email, items] = form.querySelectorAll('input, textarea');
+        const text = `New Order / Enquiry
+
+Business: ${biz.value}
+Contact: ${person.value}
+Phone: ${phone.value}
+Email: ${email.value}
+
+Items:
+${items.value}`;
+        navigator.clipboard.writeText(text).then(()=>{
+          copyBtn.innerHTML = '<i class="bi bi-clipboard-check me-2"></i>Copied!';
+          setTimeout(()=> copyBtn.innerHTML = '<i class="bi bi-clipboard me-2"></i>Copy as Text', 1500);
+        });
+      });
+    })();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- SEO structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"MedicalBusiness",
+    "name":"Shri Shrinivas Pharma",
+    "address":{"@type":"PostalAddress","streetAddress":"19, Ponnusamy Aranmanai Street","addressLocality":"Ariyalur","postalCode":"621704","addressRegion":"TN","addressCountry":"IN"},
+    "telephone":"+919443162172",
+    "openingHours":"Mo-Sa 09:30-20:00",
+    "sameAs":["https://maps.app.goo.gl/jNsDyhjsod7g4AVL7","https://wa.me/919443162172"],
+    "image":"balaji.png",
+    "slogan":"SSP Since 1995"
+  }
+  </script>
+</body>
+</html>
